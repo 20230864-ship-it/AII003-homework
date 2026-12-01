@@ -6,11 +6,11 @@
 
 ## Overview
 
-This assignment tests the `Student` class in `student.py`. The tests in `test_student.py` use Python's built-in `unittest` module.
+The [Student class](./student.py) implements the design shown in the UML diagram below. The [unit tests](./test_student.py) import `Student` from `student.py` and check course enrollment, withdrawal, GPA updates, and honors eligibility.
 
 ## Student UML Class Diagram
 
-![Student UML class diagram](./student-uml.png)
+![Student UML class diagram](./student-uml%20%281%29.png)
 
 ## Test Cases
 
