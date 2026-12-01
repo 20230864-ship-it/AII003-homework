@@ -8,9 +8,13 @@
 
 This assignment tests the `Student` class in `student.py`. The tests in `test_student.py` use Python's built-in `unittest` module.
 
+## Student UML Class Diagram
+
+![Student UML class diagram](./student-uml.png)
+
 ## Test Cases
 
-Each test starts with a new student whose course list is empty and whose GPA is 0.0.
+Each test method starts with a new student whose course list is empty and whose GPA is 0.0.
 
 | ID | Scenario | Input / Steps | Expected Result | Actual Result | Status |
 | --- | --- | --- | --- | --- | --- |
